@@ -8,8 +8,12 @@ Final project for Computing for Engineers (ENGR 2221), Columbus State University
 
 Click the button to run it in your browser. Nothing to install; it loads fictional sample data automatically.
 
-<!-- TODO: after re-running with the sample data, save the chart as media/projection_chart.png -->
-![Projected retirement fund](media/projection_chart.png)
+**Demo:** entering inputs, running the simulation, and viewing the projected fund (sample data).
+
+
+https://github.com/user-attachments/assets/d66d9376-3cd7-4b0a-92ea-4f5496f43cc7
+
+
 
 ## What It Does
 
@@ -68,7 +72,7 @@ When run in Colab, uploaded files stay in your session and are not saved to this
 | `code/SSearnings1.csv`, `code/SSearnings2.csv` | Fictional sample earnings histories |
 | `code/SS.csv`, `code/SS2.csv` | SSA reference tables (Average Wage Index, taxable maximums, bend points, COLAs) plus calculation columns the notebook fills in |
 | `code/mirror.csv` | Year-by-year portfolio projection written by the notebook |
-| <!-- TODO: path to presentation PDF --> | Project presentation |
+| `docs/presentation.pdf` | Project presentation |
 
 Built with Python, Pandas, NumPy, Matplotlib, and ipywidgets.
 
